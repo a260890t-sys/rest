@@ -1,0 +1,6 @@
+{
+  "name": "ひといきチェア",
+  "description": "今の気分を1タップするだけで、椅子に座ったままできる30〜90秒のストレッチ・呼吸ガイドとタイマーが自動で始まる1画面セルフケアアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
